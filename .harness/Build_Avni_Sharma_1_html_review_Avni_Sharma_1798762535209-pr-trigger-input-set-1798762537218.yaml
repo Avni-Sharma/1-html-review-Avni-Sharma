@@ -1,0 +1,14 @@
+inputSet:
+  name: Build_Avni_Sharma_1_html_review_Avni_Sharma_1798762535209-pr-trigger-input-set
+  identifier: Build_Avni_Sharma_1_html_review_Avni_Sharma_1798762535209prtriggerinputset
+  orgIdentifier: default
+  projectIdentifier: demo12
+  pipeline:
+    identifier: Build_Avni_Sharma_1_html_review_Avni_Sharma_1798762535209
+    properties:
+      ci:
+        codebase:
+          build:
+            type: PR
+            spec:
+              number: <+trigger.prNumber>
